@@ -1,0 +1,4 @@
+# originals stay local: the photo carries camera/GPS metadata; the page serves paper_figure/web/ only
+pictures/IMG_*
+paper_figure/Figure_*
+paper_figure/figure_*
