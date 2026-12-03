@@ -971,6 +971,13 @@
   /* project role pill: neutral next to the accent "Ongoing" pill */
   .status.role-pill { color: var(--muted); background: var(--bg); border-color: var(--line); }
 
+  /* phones: photo on its own row, then name/role, then the contact box — photo and box both at full width */
+  @media (max-width: 480px) {
+    aside img.photo { width: 100%; max-width: none; height: auto; }
+    .photo-slot.empty { width: 100%; }
+    aside .contact { max-width: none; }
+  }
+
   /* GPA next to the degree */
   .rows .degree .gpa { font-family: var(--mono); font-size: 11px; font-weight: 400; color: var(--faint); white-space: nowrap; }
 
