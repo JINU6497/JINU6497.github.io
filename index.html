@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jinwoo Park - Profile</title>
+<title>Jinwoo Park</title>
 <meta name="description" content="Jinwoo Park — Ph.D. candidate in Industrial Engineering at Seoul National University (DSBA Lab), working on time-series forecasting and anomaly detection.">
 <!-- link previews (KakaoTalk, Slack, X, ...) -->
 <meta property="og:type" content="website">
@@ -19,7 +19,8 @@
 <meta name="twitter:description" content="Jinwoo Park — Ph.D. candidate in Industrial Engineering at Seoul National University (DSBA Lab).">
 <meta name="twitter:image" content="https://jinu6497.github.io/pictures/profile.jpg">
 <meta name="theme-color" content="#FBFBF9">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="logos/favicon.ico" sizes="any">
+<link rel="icon" href="logos/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -179,8 +180,9 @@
     display: inline-flex;
     align-items: center;
     font-family: var(--head);
-    font-weight: 600;
-    font-size: 16px;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 1.2;       /* keeps the header height set by the 34px theme toggle */
     color: var(--text);
     letter-spacing: -0.01em;
   }
@@ -200,6 +202,11 @@
     pointer-events: none;
   }
   .bot svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  /* pixel cat (logos/favicon.svg) in place of the robot: slides in, then hops once */
+  .bot { height: 24px; bottom: -2px; }
+  .bot img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+  .brand:hover .bot img, .brand:focus-visible .bot img { animation: cat-hop .45s ease-out .6s both; }
+  @keyframes cat-hop { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-4px); } }
   .bot .bot-shell { fill: #E8ECF4; stroke: #6B7487; stroke-width: 1; }
   .bot .bot-line { stroke: #6B7487; stroke-width: 1.6; stroke-linecap: round; fill: none; }
   :root[data-theme="dark"] .bot .bot-shell { fill: #CDD5E8; stroke: #8D97AE; }
@@ -1003,23 +1010,7 @@
 <!-- ================= TOP NAV ================= -->
 <header class="top">
   <div class="bar">
-    <a class="brand" href="#top" aria-label="Jinwoo Park, back to the top">Jinwoo Park<span class="brand-period">.</span><span class="bot" aria-hidden="true"><svg viewBox="0 0 28 32">
-      <g class="bot-head">
-        <line class="bot-line" x1="14" y1="6" x2="14" y2="3.4" style="stroke-width:1.1"/>
-        <circle class="bot-ant" cx="14" cy="2.6" r="1.7"/>
-        <rect class="bot-shell" x="5" y="6" width="18" height="12" rx="4"/>
-        <rect x="7.3" y="8.3" width="13.4" height="7.4" rx="2.6" fill="#263043"/>
-        <ellipse class="bot-eye" cx="11.2" cy="12" rx="1.3" ry="1.7" fill="#6FE3F5"/>
-        <ellipse class="bot-eye" cx="16.8" cy="12" rx="1.3" ry="1.7" fill="#6FE3F5"/>
-        <circle cx="9.1" cy="14.4" r=".75" fill="#F7A8B8"/><circle cx="18.9" cy="14.4" r=".75" fill="#F7A8B8"/>
-      </g>
-      <path class="bot-line" d="M8.5 21 5.6 24.4"/>
-      <g class="bot-arm"><path class="bot-line" d="M19.5 21 23 17.2"/><circle class="bot-shell" cx="23.3" cy="16.8" r="1.2"/></g>
-      <rect class="bot-shell" x="8.5" y="19" width="11" height="7.5" rx="2.4"/>
-      <circle cx="14" cy="22.7" r="1.1" fill="#F2B544"/>
-      <g class="bot-wheel"><circle cx="11" cy="28.6" r="2.6" fill="#5B6475"/><path d="M11 26.6v4M9 28.6h4" stroke="#C9D0DC" stroke-width=".7"/></g>
-      <g class="bot-wheel"><circle cx="17" cy="28.6" r="2.6" fill="#5B6475"/><path d="M17 26.6v4M15 28.6h4" stroke="#C9D0DC" stroke-width=".7"/></g>
-    </svg></span></a>
+    <a class="brand" href="#top" aria-label="Jinwoo Park, back to the top">Jinwoo Park<span class="brand-period">.</span><span class="bot" aria-hidden="true"><img src="logos/favicon.svg" alt="" width="24" height="24"></span></a>
     <div class="bar-right">
       <nav>
         <a href="#about">About</a>
